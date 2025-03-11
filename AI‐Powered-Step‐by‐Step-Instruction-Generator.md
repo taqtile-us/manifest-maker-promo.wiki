@@ -5,6 +5,7 @@ Traditional manuals are often too complex, lengthy, and difficult to navigate. O
 AI transforms this process by automatically analyzing manuals, extracting key steps, and generating clear, structured, step-by-step workflows.
 
 📌 Key Benefits of AI-Generated Instructions
+
 ✅ Fast & Accurate Processing
 AI scans uploaded videos or text-based manuals, identifying essential steps for any operation.
 
