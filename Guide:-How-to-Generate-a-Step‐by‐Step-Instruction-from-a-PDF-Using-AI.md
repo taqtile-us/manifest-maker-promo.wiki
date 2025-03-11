@@ -11,4 +11,10 @@ To create a template, follow these steps:
 3. Click **"Done"** to confirm and generate the template.  
 <img src="https://github.com/user-attachments/assets/03efab09-2034-4b32-a0dc-63da616439b5" width="300" height="700"/>
 
+## Adding PDF to the Template  
+To attach a PDF to your template, follow these steps:  
 
+1. Click the **"Add Bookmark"** . 
+2. .
+3. Select a file to upload.
+4. Wait for the PDF to load.
