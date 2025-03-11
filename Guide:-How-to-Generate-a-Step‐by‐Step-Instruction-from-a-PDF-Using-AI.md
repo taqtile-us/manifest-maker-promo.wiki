@@ -30,6 +30,8 @@ To attach a PDF to your template, follow these steps:
 2. Click on the "Generate" button
 
 <img src="https://github.com/user-attachments/assets/a2ccb48c-7cc6-467e-ab9c-af610a3bd445" width="900" height="700"/>
+<img src="https://github.com/user-attachments/assets/1511a3de-9367-4c5e-88ba-080f0d191eb1" width="900" height="700"/>
+
 
 ## The text-based step-by-step guide is ready
 
