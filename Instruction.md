@@ -17,13 +17,10 @@ To create a template, follow these steps:
 To attach a video to your template, follow these steps:  
 
 1. Click the **"Add video"** button in the center of the screen. 
-<img src="https://github.com/user-attachments/assets/11a51e88-e1fe-4fff-896a-fc47281890dc" width="300" height="700"/>
-
-<br>
-
 2. Choose how to upload your video.
 3. Select a file to upload.
 4. Wait for the video to load.
+<img src="https://github.com/user-attachments/assets/11a51e88-e1fe-4fff-896a-fc47281890dc" width="300" height="700"/>
 
 
 <br>
