@@ -1,4 +1,3 @@
-# Creating a Template and Filling in the First Step  
 
 ## 🔗 Table of Contents    
 - [1. Creating a Template](#1-creating-a-template)  
