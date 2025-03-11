@@ -40,10 +40,18 @@ To attach a video to your template, follow these steps:
 
 ### 3. A step-by-step guide is required
 
+1. Click on the dropdown with the step number
+2. Click on the “Autogenerate Steps” button
+
 <img src="https://github.com/user-attachments/assets/e2b31e22-06af-4420-92c1-32e4e0f0df8b" width="300" height="700"/>
 
 
+<br>
+
 ### 4. Generating a step-by-step text guide from a video using AI
+
+1. Attach the previously uploaded video
+2. Click on the "Generate" button
 
 <img src="https://github.com/user-attachments/assets/b20f1c52-1f25-4d60-b65c-5a36cf94942d" width="300" height="700"/>
 
