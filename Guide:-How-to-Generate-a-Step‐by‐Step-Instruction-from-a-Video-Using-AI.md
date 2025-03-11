@@ -1,7 +1,5 @@
 ### 
-
-<img width="773" alt="image" src="https://github.com/user-attachments/assets/013d65b9-a59f-4b31-82f2-9a8b5885c15b" />
-
+<img width="767" alt="Снимок экрана 2025-03-11 в 17 14 07" src="https://github.com/user-attachments/assets/bb9dd1d8-14ce-47ac-afa2-0c688c6f83f1" />
 
 ## Creating a Template  
 To create a template, follow these steps:  
