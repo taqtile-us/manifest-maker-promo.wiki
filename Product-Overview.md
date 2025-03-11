@@ -1,5 +1,7 @@
 1. Problem: Lack of a Step-by-Step Text Guide for Performing the Operation
 
+<img src="https://github.com/user-attachments/assets/9d66928e-ceb0-419d-aa35-c8f32554ba6f" width="660" height="700"/>
+
 
 2. Creation of a Template with Video Instruction
 <img src="https://github.com/user-attachments/assets/afab9cf2-67a0-4d6d-b57f-87c7a8d67865" width="300" height="700"/>
