@@ -26,20 +26,12 @@ To attach a video to your template, follow these steps:
 ### Generating a step-by-step text guide from a video using AI
 1. Click on the dropdown with the step number
 2. Click on the “Autogenerate Steps” button
-
+3. Attach the previously uploaded video
+4. Click on the "Generate" button
 <img src="https://github.com/user-attachments/assets/e2b31e22-06af-4420-92c1-32e4e0f0df8b" width="300" height="700"/>
-
-
-<br>
-
-### 4. 
-
-1. Attach the previously uploaded video
-2. Click on the "Generate" button
-
 <img src="https://github.com/user-attachments/assets/b20f1c52-1f25-4d60-b65c-5a36cf94942d" width="300" height="700"/>
 
-### 5. The text-based step-by-step guide is ready
+### The text-based step-by-step guide is ready
 
 <img src="https://github.com/user-attachments/assets/3a9b99c0-783c-4d38-be3b-6e51cce51a42" width="300" height="700"/>
 
