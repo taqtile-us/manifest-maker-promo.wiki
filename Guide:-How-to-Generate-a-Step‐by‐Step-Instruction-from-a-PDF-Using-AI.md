@@ -18,3 +18,14 @@ To attach a PDF to your template, follow these steps:
 2. .
 3. Select a file to upload.
 4. Wait for the PDF to load.
+
+
+## Generating a step-by-step text guide from PDF using AI
+1. Click on the dropdown with the step number
+2. Click on the “Autogenerate Steps” button
+3. 
+4. Click on the "Generate" button
+
+
+## The text-based step-by-step guide is ready
+
