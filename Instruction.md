@@ -1,6 +1,6 @@
-### 1. Problem: Lack of a Step-by-Step Text Guide for Performing the Operation
+### 
 
-<img src="https://github.com/user-attachments/assets/9d66928e-ceb0-419d-aa35-c8f32554ba6f" width="660" height="700"/>
+<img width="637" alt="image" src="https://github.com/user-attachments/assets/22ec7ba0-9d72-46a5-97f3-4ce205afc072" />
 
 
 
