@@ -1,7 +1,6 @@
 ### 
 
-<img width="637" alt="image" src="https://github.com/user-attachments/assets/22ec7ba0-9d72-46a5-97f3-4ce205afc072" />
-
+<img width="773" alt="image" src="https://github.com/user-attachments/assets/d70ec0ee-3a17-4084-adcd-45da994a3cdd" />
 
 
 ## Creating a Template  
