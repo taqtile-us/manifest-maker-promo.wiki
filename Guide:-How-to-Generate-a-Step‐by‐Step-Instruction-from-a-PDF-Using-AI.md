@@ -16,7 +16,7 @@ To attach a PDF to your template, follow these steps:
 
 1. Click on the "Autogenerate Steps" button
 2. Click on the "Use Existing Manual" button
-3. Select a file to upload.
+3. Select an existing manual in pdf format 
 4. Wait for the PDF to load.
 
 
