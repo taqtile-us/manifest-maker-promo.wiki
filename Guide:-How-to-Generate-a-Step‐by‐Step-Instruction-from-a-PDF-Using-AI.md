@@ -9,7 +9,8 @@ To create a template, follow these steps:
 2. In the **"Template Name"** field, **enter a meaningful name** for your template.  
 3. Click **"Done"** to confirm and generate the template.  
 
-<img src="https://github.com/user-attachments/assets/22774802-8ad5-433d-9fac-5029f417cbbb" width="900" height="700"/>
+
+<img src="https://github.com/user-attachments/assets/7c486c97-ad82-45ba-9dcc-0b4d10be42a5" width="900" height="700"/>
 
 ## Adding PDF to the Template  
 To attach a PDF to your template, follow these steps:  
@@ -19,7 +20,8 @@ To attach a PDF to your template, follow these steps:
 3. Select an existing manual in pdf format 
 4. Wait for the PDF to load.
 
-<img src="https://github.com/user-attachments/assets/63167d7c-4d5e-447e-ae33-202574476ea2" width="900" height="700"/>
+
+<img src="https://github.com/user-attachments/assets/8edc4fb3-82a3-4397-88e2-af6a4935571e" width="900" height="700"/>
 <img src="https://github.com/user-attachments/assets/f99209f4-4936-49ec-aa9f-519fc57def12" width="900" height="700"/>
 
 
