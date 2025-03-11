@@ -18,7 +18,7 @@ To create a template, follow these steps:
 2. In the **"Template Name"** field, **enter a meaningful name** for your template.  
 3. Click **"Done"** to confirm and generate the template.  
 
-[⬆️ Back to Table of Contents](#creating-a-template-and-filling-in-the-first-step)
+[⬆️ Back to Table of Contents](#-table-of-contents)
 
 ---
 
@@ -34,7 +34,7 @@ To attach a video to your template, follow these steps:
 3. Select a file to upload.
 4. Wait for the video to load.
 
-[⬆️ Back to Table of Contents](#creating-a-template-and-filling-in-the-first-step)
+[⬆️ Back to Table of Contents](#-table-of-contents)
 
 ---
 
@@ -58,4 +58,4 @@ To modify the template information, follow these steps:
 7. Click on the **"Done"** button.
 <img src="https://github.com/user-attachments/assets/1d2b59e3-05e6-4835-9ff4-b088c149c877" width="300" height="700"/>
 
-[⬆️ Back to Table of Contents](#creating-a-template-and-filling-in-the-first-step)
+[⬆️ Back to Table of Contents](#-table-of-contents)
