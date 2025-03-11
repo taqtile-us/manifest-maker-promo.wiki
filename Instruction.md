@@ -5,7 +5,6 @@
 
 
 ## Creating a Template  
-
 To create a template, follow these steps:  
 <br>
 1. **Click** the **"New Template"** button on the interface.  
