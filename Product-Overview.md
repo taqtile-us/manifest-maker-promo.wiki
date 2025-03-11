@@ -3,7 +3,6 @@
 - [1. Creating a Template](#1-creating-a-template)  
 - [2. Creating a Template](#1-creating-a-template)  
 - [3. Adding a Video to the Template](#2-adding-a-video-to-the-template)  
-- [4. Modifying Template Information](#3-modifying-template-information) 
 
 --- 
  
