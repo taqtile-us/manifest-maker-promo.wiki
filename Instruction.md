@@ -1,4 +1,4 @@
-### Problem: Lack of a Step-by-Step Text Guide for Performing the Operation
+### 1. Problem: Lack of a Step-by-Step Text Guide for Performing the Operation
 
 <img src="https://github.com/user-attachments/assets/9d66928e-ceb0-419d-aa35-c8f32554ba6f" width="660" height="700"/>
 
