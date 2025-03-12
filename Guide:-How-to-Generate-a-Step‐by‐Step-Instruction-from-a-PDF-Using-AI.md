@@ -28,6 +28,17 @@ To attach a PDF to your template, follow these steps:
 
 ## Generating a step-by-step text guide from PDF using AI
 1. Fill in the “Custom Prompt” field
+
+*Pay attention: A single PDF file may contain multiple instructions, so you must specify exactly what instruction you are trying to generate.*
+
+Examples:
+
+- “Imagining process” *(very short prompt when one PDF = one instruction)*
+- “How to change the saw blade?” *(example for a circular saw)*
+- “Procedure: Acquiring and Submitting Phantom Images”
+- “What is the process for installing software updates on Windows?”
+- “What are the steps to set up a new printer?”
+
 2. Click on the "Generate" button
 
 <img src="https://github.com/user-attachments/assets/a2ccb48c-7cc6-467e-ab9c-af610a3bd445" width="900" height="700"/>
